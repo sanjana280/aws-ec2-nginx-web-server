@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project A - EC2 Web Server</title>
+</head>
+<body>
+    <h1> EC2 Web Server Deployed Successfully</h1>
+    <p>This website is hosted on AWS EC2 using Nginx.</p>
+    <p>Deployed by Sanjana Gupta</p>
+</body>
+</html>
